@@ -14,6 +14,10 @@
     font-family: "Roboto", sans-serif;
 } */
 
+
+
+
+
 html{
      scroll-behavior: smooth;
 }
@@ -113,7 +117,7 @@ transition: 0.5s;
     
     min-height: 100vh;
    
-    background-image:linear-gradient(rgba(0,0,0,0.7) , black) , url(..//Images/header.jpeg);
+    background-image:linear-gradient(rgba(0,0,0,0.7) , black) , url(../Images/header.jpeg);
        background-position: center center;
     background-size: cover;
     transition: 'section' 1s;
